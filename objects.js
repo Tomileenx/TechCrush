@@ -59,4 +59,6 @@ console.log(Object.values(user))
 console.log(Object.entries(user))
 
 // for of 
-// for (let value for user)
+for (let value of Object.values(user)) {
+    console.log(value);
+}

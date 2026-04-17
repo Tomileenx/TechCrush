@@ -50,66 +50,65 @@ console.log(slicedString);
 console.log(subsString);
 
 // repalce and replaceAll
-let textExample = "Tomi is a techie. Tomi loves coding and Tomi loves learning.";
-let replacedText = textExample.replace("Tomi", "He");
-let replacedAllText = textExample.replaceAll("Tomi", "He");
+// let textExample = "Tomi is a techie. Tomi loves coding and Tomi loves learning.";
+// let replacedText = textExample.replace("Tomi", "He");
+// let replacedAllText = textExample.replaceAll("Tomi", "He");
 
-console.log(replacedText);
-console.log(replacedAllText);
+// console.log(replacedText);
+// console.log(replacedAllText);
 
 
 
-// Class work
-const msg = "    Hello, WORLD!  ";
-let removeWhiteSpace = msg.trim();
-let startWithHello = msg.startsWith("Hello");
-let contains = msg.includes("Hello");
-let endWithWorld = msg.endsWith("WORLD!")
-let capital = msg.toUpperCase();
-let small = msg.toLowerCase();
-let indexPoint = msg.indexOf("WORLD");
-let replaces = msg.replace("WORLD", "Nigeria");
-let replacesAll = msg.replaceAll("L", "1");
-let getWord = msg.substring(3, 8);
+// // Class work
+// const msg = "Hello, WORLD!  ";
+// let removeWhiteSpace = msg.trim();
+// let startWithHello = msg.startsWith("Hello");
+// let contains = msg.includes("Hello");
+// let endWithWorld = msg.endsWith("WORLD!")
+// let capital = msg.toUpperCase();
+// let small = msg.toLowerCase();
+// let indexPoint = msg.indexOf("WORLD");
+// let replaces = msg.replace("WORLD", "Nigeria");
+// let replacesAll = msg.replaceAll("L", "1");
+// let getWord = removeWhiteSpace.substring(3, 8);
 
-console.log(removeWhiteSpace);
-console.log(startWithHello);
-console.log(endWithWorld);
-console.log(contains);
-console.log(capital);
-console.log(small);
-console.log(indexPoint);
-console.log(replaces);
-console.log(replacesAll);
-console.log(getWord);
+// console.log(removeWhiteSpace);
+// console.log(startWithHello);
+// console.log(endWithWorld);
+// console.log(contains);
+// console.log(capital);
+// console.log(small);
+// console.log(indexPoint);
+// console.log(replaces);
+// console.log(replacesAll);
+// console.log(getWord);
 
-// split 
-let sentence = "LANGUAGES: JavaScript Python Java C++";
-let splitSentence = sentence.split(" ");
-console.log(splitSentence);
+// // split 
+// let sentence = "LANGUAGES: JavaScript Python Java C++";
+// let splitSentence = sentence.split(" ");
+// console.log(splitSentence);
+
+// let strng = "Coding is fun";
+
+// let word = strng.slice(0, 6);
+// console.log(word)
+
+// // split convers a string into an array
+// const colors = "red, green, yellow, blue";
+// const comma = colors.split(", ")
+// console.log(comma);
+
+// // join converts an array back into a string
+// const joined = comma.join(" / ");
+// console.log(joined);
+
+// const url = "/api/v1/users";
+// const splash = url.split("/");
+// console.log(splash);
+
+// const indexOfV1 = splash[2];
+// console.log(indexOfV1);
 
 let strng = "Coding is fun";
-
-let word = strng.slice(0, 6);
-console.log(word)
-
 let fun = strng.substring(10, 13);
-console.log(fun);
-console.log(strng.slice(7, 9));
-
-// split convers a string into an array
-const colors = "red, green, yellow, blue";
-const comma = colors.split(", ")
-console.log(comma);
-
-// join converts an array back into a string
-const joined = comma.join(" / ");
-console.log(joined);
-
-const url = "/api/v1/users";
-const splash = url.split("/");
-console.log(splash);
-
-const indexOfV1 = splash[2];
-console.log(indexOfV1);
-
+console.log(strng.slice(-6));
